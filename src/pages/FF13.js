@@ -13,6 +13,7 @@ import ItemCombobox from '../components/ff13/ItemCombobox'
 import StageCard from '../components/ff13/StageCard'
 import Totals from '../components/ff13/Totals'
 import Switch from '../components/ff13/Switch'
+import ComponentReference from '../components/ff13/ComponentReference'
 import {formatGil, formatNumber, formatStats} from '../components/ff13/format'
 
 const DATA = {itemMap: ItemMap, componentMap: ComponentMap, constants: Constants}
@@ -221,6 +222,8 @@ function FF13() {
                         </p>
                     </>
                 )}
+
+                <ComponentReference/>
             </div>
         </div>
     )

@@ -1,0 +1,2642 @@
+[
+ {
+  "id": "d-mon",
+  "name": "D.Mon",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Plasma Saber",
+    "dps": 92.4,
+    "dpsReload": 92.4,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "60",
+    "detail": ""
+   },
+   {
+    "label": "Portable Fusion Repeater",
+    "dps": 93.76,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "12",
+    "detail": ""
+   },
+   {
+    "label": "Focused Fusion (perk)",
+    "dps": 117.0,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "36 per bullet x 3.25 shots/s (Blizzard hotfix notes, Sept 17 2026; the wiki still says 45)",
+    "detail": "36 per bullet x 3.25 shots/s (Blizzard hotfix notes, Sept 17 2026; the wiki still says 45)",
+    "perk": true
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Surging Strike (6s cd)",
+    "text": "70",
+    "detail": "70"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Limit Break",
+   "value": 125.0,
+   "text": "125",
+   "detail": "125"
+  },
+  "maxDps": {
+   "value": 92.4,
+   "label": "Plasma Saber",
+   "note": "",
+   "withPerk": 117.0
+  },
+  "dropped": 0
+ },
+ {
+  "id": "d-va",
+  "name": "D.Va",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Fusion Cannons",
+    "dps": 146.0,
+    "dpsReload": 146.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "2 - 0.6 (per projectile)",
+    "detail": "2 - 0.6 (per projectile) | 22 - 6.6 (per volley)"
+   },
+   {
+    "label": "Light Gun",
+    "dps": 98.0,
+    "dpsReload": 65.77,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "14",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Boosters (4s cd)",
+    "text": "25",
+    "detail": "25"
+   },
+   {
+    "label": "Micro Missiles (7s cd)",
+    "text": "7.5",
+    "detail": "2 (direct hit bonus) | 5.5 - 1.375 (splash, enemy) | 5.5 - 1.375 (splash, self) (wiki total)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Self-Destruct",
+   "value": 1000.0,
+   "text": "1000",
+   "detail": "1000 - 100"
+  },
+  "maxDps": {
+   "value": 146.0,
+   "label": "Fusion Cannons",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "domina",
+  "name": "Domina",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Photon Magnum",
+    "dps": 90.0,
+    "dpsReload": 72.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "60 (over time)",
+    "detail": "60 (over time) | 60 (hitscan shot)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Sonic Repulsors (7s cd)",
+    "text": "80",
+    "detail": "40 base + 40 when the target hits a wall = 80 | 40 (base) | 40 (wall impact)"
+   },
+   {
+    "label": "Crystal Charge (7s cd)",
+    "text": "150",
+    "detail": "50 over time + 100 explosion at the centre (falls to 50 at range) = 150 | 50 (over time) | 100 - 50 (explosion)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Panopticon",
+   "value": 300.0,
+   "text": "300",
+   "detail": "75 (piercing hit) | 300 - 100 (barrier health-based implosion)"
+  },
+  "maxDps": {
+   "value": 90.0,
+   "label": "Photon Magnum",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "doomfist",
+  "name": "Doomfist",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Hand Cannon",
+    "dps": 73.3,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "5 - 1.5 (per shot)",
+    "detail": "5 - 1.5 (per shot) | 55 - 16.5 (per volley)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Rocket Punch (4s cd)",
+    "text": "113",
+    "detail": "25 - 75 (base, impact damage) | 10 - 40 (base, wall slam) | 38 - 113 (empowered, impact damage) | 15 - 60 (empowered, wall slam)"
+   },
+   {
+    "label": "Seismic Slam (6.5s cd)",
+    "text": "60",
+    "detail": "60"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Meteor Strike",
+   "value": 300.0,
+   "text": "300",
+   "detail": "300 (inner sphere) | 100 - 50 (outer sphere)"
+  },
+  "maxDps": {
+   "value": 73.3,
+   "label": "Hand Cannon",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "hazard",
+  "name": "Hazard",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Bonespur",
+    "dps": 131.58,
+    "dpsReload": 87.46,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "7.5 - 2.25 (per shot)",
+    "detail": "7.5 - 2.25 (per shot) | 75 - 22.5 (per volley)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Spike Guard",
+    "text": "175",
+    "detail": "11.67 per projectile | 175 maximum"
+   },
+   {
+    "label": "Violent Leap (5.5s cd)",
+    "text": "70",
+    "detail": "70 (slash)"
+   },
+   {
+    "label": "Jagged Wall (12s cd)",
+    "text": "50",
+    "detail": "50"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Downpour",
+   "value": 90.0,
+   "text": "90",
+   "detail": "90 over 0.3 seconds"
+  },
+  "maxDps": {
+   "value": 131.58,
+   "label": "Bonespur",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "junker-queen",
+  "name": "Junker Queen",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Scattergun",
+    "dps": 106.67,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "8 - 2.4 (per shot)",
+    "detail": "8 - 2.4 (per shot) | 80 - 24 (per volley)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Jagged Blade (6s cd)",
+    "text": "65",
+    "detail": "65 (thrown hit) | 30 over 3 seconds (wound, thrown hit) | 15 over 3 seconds (wound, return hit & melee)"
+   },
+   {
+    "label": "Carnage (7s cd)",
+    "text": "105",
+    "detail": "105 (impact) | 40 over 3 seconds (wound)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Rampage",
+   "value": 90.0,
+   "text": "90",
+   "detail": "40 impact | 90 over 4.5 seconds"
+  },
+  "maxDps": {
+   "value": 106.67,
+   "label": "Scattergun",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "mauga",
+  "name": "Mauga",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Incendiary Chaingun",
+    "dps": 69.44,
+    "enhanced": [],
+    "hit": "4 /hit"
+   },
+   {
+    "label": "Volatile Chaingun",
+    "dps": 69.44,
+    "enhanced": [],
+    "hit": "4 /hit"
+   },
+   {
+    "label": "Both guns",
+    "dps": 138.88,
+    "enhanced": [
+     {
+      "label": "burning",
+      "dps": 208.32
+     }
+    ],
+    "hit": "wiki: 138.88, 208.32 on a burning target"
+   },
+   {
+    "label": "Burn damage",
+    "dps": 20,
+    "enhanced": [],
+    "hit": "20 per second (raised from 15 in the November 2026 patch)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Overrun (6s cd)",
+    "text": "150",
+    "detail": "30 (collision) | 75 (stomp, outer radius) | 150 (stomp, inner radius)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": null,
+  "maxDps": {
+   "value": 228.32,
+   "label": "Both guns on a burning target + burn",
+   "note": "208.32 from the wiki's both-guns figure + 20 burn (burn raised from 15 to 20 in the November 2026 patch; the wiki's 223.32 still uses 15)"
+  },
+  "dropped": 0
+ },
+ {
+  "id": "orisa",
+  "name": "Orisa",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Augmented Fusion Driver",
+    "dps": 140.0,
+    "dpsReload": 140.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "14",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Energy Javelin (7s cd)",
+    "text": "110",
+    "detail": "70 (direct impact) | 40 (wall collision) (wiki total)"
+   },
+   {
+    "label": "Javelin Spin (8s cd)",
+    "text": "20",
+    "detail": "20 (first hit) | 5.3 (subsequent hits)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Terra Surge",
+   "value": 500.0,
+   "text": "500",
+   "detail": "18.8/s (periodic damage) | 72 - 500 (release)"
+  },
+  "maxDps": {
+   "value": 140.0,
+   "label": "Augmented Fusion Driver",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "ramattra",
+  "name": "Ramattra",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Void Accelerator",
+    "dps": 125.0,
+    "dpsReload": 104.17,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "5",
+    "detail": ""
+   },
+   {
+    "label": "Pummel",
+    "dps": 108.55,
+    "dpsReload": 108.55,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "65",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Ravenous Vortex (11s cd)",
+    "text": "100",
+    "detail": "30 (explosion damage) | 70 over time (wiki total)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Annihilation",
+   "value": 35.0,
+   "text": "35/s",
+   "detail": "35 per second"
+  },
+  "maxDps": {
+   "value": 125.0,
+   "label": "Void Accelerator",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "reinhardt",
+  "name": "Reinhardt",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Rocket Hammer",
+    "dps": 105.0,
+    "dpsReload": 105.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "100",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Charge (7s cd)",
+    "text": "300",
+    "detail": "300 (pinned to wall) | 50 (collision w/out pin)"
+   },
+   {
+    "label": "Fire Strike (6s cd)",
+    "text": "125",
+    "detail": "125"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Earthshatter",
+   "value": 200.0,
+   "text": "200",
+   "detail": "50 (base) | 200 (critical)"
+  },
+  "maxDps": {
+   "value": 105.0,
+   "label": "Rocket Hammer",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "roadhog",
+  "name": "Roadhog",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Scrap Gun",
+    "dps": 203.13,
+    "dpsReload": 154.76,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "4.25 - 1.275 (per pellet)",
+    "detail": "4.25 - 1.275 (per pellet) | 40 (center pellet) | 102 - 34 (per shot) | 216 - 64.8 (per volley)"
+   },
+   {
+    "label": "Trash Compactor",
+    "dps": null,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "85-210 /hit",
+    "detail": "direct hit 85 (min charge) to 210 (max charge); area of effect 75-23 at min charge, 200-60 at max charge"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Chain Hook (6s cd)",
+    "text": "25",
+    "detail": "25"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Whole Hog",
+   "value": 768.0,
+   "text": "768/s",
+   "detail": "768 while firing"
+  },
+  "maxDps": {
+   "value": 203.13,
+   "label": "Scrap Gun",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "sigma",
+  "name": "Sigma",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Hyperspheres",
+    "dps": 73.3,
+    "dpsReload": 73.3,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "20 (direct hit bonus)",
+    "detail": "20 (direct hit bonus) | 40 - 12 (splash, enemy)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Accretion (10s cd)",
+    "text": "120",
+    "detail": "80 (direct) | 40 - 12 (splash, enemy) | 20 - 6 (splash, self) (wiki total)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Gravitic Flux",
+   "value": 50.0,
+   "text": "50",
+   "detail": "50 (lift) | 50% max HP (slam)"
+  },
+  "maxDps": {
+   "value": 73.3,
+   "label": "Hyperspheres",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "winston",
+  "name": "Winston",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Tesla Cannon",
+    "dps": 70.0,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "70 per second",
+    "detail": ""
+   },
+   {
+    "label": "Tesla Cannon Alt Fire",
+    "dps": 14.67,
+    "dpsReload": 14.67,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "15.93 (min charge)",
+    "detail": "15.93 (min charge) | 60 (max charge)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Jump Pack (5s cd)",
+    "text": "60",
+    "detail": "1 (collision) | 60 - 1 (landing)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Primal Rage",
+   "value": 76.22,
+   "text": "76.22/s",
+   "detail": "76.22 while firing"
+  },
+  "maxDps": {
+   "value": 70.0,
+   "label": "Tesla Cannon",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "wrecking-ball",
+  "name": "Wrecking Ball",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Quad Cannons",
+    "dps": 125.0,
+    "dpsReload": 83.33,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "5 - 1.5 per shot",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Grappling Claw (5s cd)",
+    "text": "60",
+    "detail": "60 (fireball collision)"
+   },
+   {
+    "label": "Piledriver (8s cd)",
+    "text": "100",
+    "detail": "100 - 20"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Minefield",
+   "value": 165.0,
+   "text": "165",
+   "detail": "165"
+  },
+  "maxDps": {
+   "value": 125.0,
+   "label": "Quad Cannons",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "zarya",
+  "name": "Zarya",
+  "role": "Tank",
+  "slots": [
+   {
+    "label": "Particle Cannon",
+    "dps": 95.0,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "95 per second (at 0%)",
+    "detail": "95 per second (at 0%) | 175 per second (100% Energy)"
+   },
+   {
+    "label": "Particle Cannon Alt Fire",
+    "dps": 55.0,
+    "dpsReload": 40.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "55 - 11 (enemy, 0% Energy)",
+    "detail": "55 - 11 (enemy, 0% Energy) | 110 - 22 (enemy, 100% Energy) | 27.5 - 5.5 (self, 0% Energy) | 55 - 11 (self, 100% Energy)"
+   }
+  ],
+  "abilities": null,
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Graviton Surge",
+   "value": 5.0,
+   "text": "5",
+   "detail": "5 (impact) | 5 per second (over time)"
+  },
+  "maxDps": {
+   "value": 95.0,
+   "label": "Particle Cannon",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "anran",
+  "name": "Anran",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Zhuque Fans",
+    "dps": 80.0,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "24 (per shot)",
+    "detail": "24 (per shot) | 48 (per volley)"
+   },
+   {
+    "label": "Fan the Flames",
+    "dps": 60.0,
+    "dpsReload": null,
+    "enhanced": [
+     {
+      "label": "burning",
+      "dps": 140
+     }
+    ],
+    "estimated": false,
+    "hit": "36 (72 burning) /hit; 140 on a burning target: 120 from the shots + 20 burn damage, which cannot be separated",
+    "detail": "6 (per pellet) | 36 (base) | 72 (burning); 140 on a burning target: 120 from the shots + 20 burn damage, which cannot be separated"
+   },
+   {
+    "label": "Burning",
+    "dps": 10.0,
+    "dpsReload": 10.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "10 per second (base)",
+    "detail": "10 per second (base) | 20 per second (fan the flames)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Inferno Rush (8s cd)",
+    "text": "30",
+    "detail": "30"
+   },
+   {
+    "label": "Dancing Blaze (8s cd)",
+    "text": "50",
+    "detail": "50"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Vermillion Ascent",
+   "value": 165.0,
+   "text": "165",
+   "detail": "165 - 90"
+  },
+  "maxDps": {
+   "value": 140,
+   "label": "Fan the Flames (burning)",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "ashe",
+  "name": "Ashe",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "The Viper",
+    "dps": 136.5,
+    "dpsReload": 117.42,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "35 - 10.5",
+    "detail": ""
+   },
+   {
+    "label": "Take Aim (ADS)",
+    "dps": 114.0,
+    "dpsReload": 107.21,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "75 - 22.5",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Coach Gun (10s cd)",
+    "text": "90",
+    "detail": "6 per shot | 90 per volley"
+   },
+   {
+    "label": "Dynamite (12s cd)",
+    "text": "100",
+    "detail": "50 - 20 (explosion, enemy) | 100 over 5 seconds (burn, enemy) | 25 - 10 (explosion, self) | 50 over 5 seconds (burn, self)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "B.O.B.",
+   "value": 120.0,
+   "text": "120",
+   "detail": "120 (charge) | 17 (arm cannons)"
+  },
+  "maxDps": {
+   "value": 136.5,
+   "label": "The Viper",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "bastion",
+  "name": "Bastion",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Configuration: Recon",
+    "dps": 138.0,
+    "dpsReload": 107.14,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "23 - 7.5",
+    "detail": ""
+   },
+   {
+    "label": "Configuration: Assault",
+    "dps": 360.0,
+    "dpsReload": 360.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "12 - 3.6",
+    "detail": ""
+   },
+   {
+    "label": "Lindholm Explosives (perk)",
+    "dps": 186.2,
+    "dpsReload": 186.2,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "50 (direct hit bonus)",
+    "detail": "50 (direct hit bonus) | 90 - 27 (splash, enemy) | 36 - 10.8 (splash, self)",
+    "perk": true
+   }
+  ],
+  "abilities": [
+   {
+    "label": "A-36 Tactical Grenade (8s cd)",
+    "text": "115",
+    "detail": "15 (direct hit bonus) | 100 - 50 (splash, enemy) | 50 - 25 (splash, self) (wiki total)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Configuration: Artillery",
+   "value": 550.0,
+   "text": "550",
+   "detail": "550 (center) | 250 - 50 (area of effect)"
+  },
+  "maxDps": {
+   "value": 360.0,
+   "label": "Configuration: Assault",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "echo",
+  "name": "Echo",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Tri-Shot",
+    "dps": 151.79,
+    "dpsReload": 110.63,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "17 (per pellet)",
+    "detail": "17 (per pellet) | 51 (per shot)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Sticky Bombs (6s cd)",
+    "text": "25",
+    "detail": "5 (direct hit) | 25 (explosion, enemy) | 12.5 (explosion, self)"
+   },
+   {
+    "label": "Focusing Beam (8s cd)",
+    "text": "75/s",
+    "detail": "75 per second | 175 per second (target <50% hp)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": null,
+  "maxDps": {
+   "value": 151.79,
+   "label": "Tri-Shot",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "emre",
+  "name": "Emre",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Synthetic Burst Rifle",
+    "dps": 137.5,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "22 - 6.67 (per shot)",
+    "detail": "22 - 6.67 (per shot) | 66 - 20 (per round)"
+   },
+   {
+    "label": "Synthetic Burst Rifle (ADS)",
+    "dps": 137.5,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": true,
+    "hit": "same as Synthetic Burst Rifle",
+    "detail": "22 - 6.67 (per shot) | 66 - 20 (per round)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Siphon Blaster (11s cd)",
+    "text": "25",
+    "detail": "10 (direct hit) | 15 - 5 (area of effect) (wiki total)"
+   },
+   {
+    "label": "Cyber Frag (9s cd)",
+    "text": "110",
+    "detail": "110 - 55 (area of effect)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Override Protocol",
+   "value": 175.0,
+   "text": "175",
+   "detail": "45 (light round direct hit) | 30 - 9 (light round area of effect) | 175 (heavy round direct hit) | 140 - 70 (heavy round area of effect)"
+  },
+  "maxDps": {
+   "value": 137.5,
+   "label": "Synthetic Burst Rifle (ADS)",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "freja",
+  "name": "Freja",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Revdraw Crossbow",
+    "dps": 154.0,
+    "dpsReload": 97.06,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "28",
+    "detail": ""
+   },
+   {
+    "label": "Take Aim",
+    "dps": null,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "115 /shot",
+    "detail": "35 direct hit + 75 explosion at the centre (falls to 30 at range) = 110 from the listed parts; the wiki states 115 total, which is the figure shown"
+   }
+  ],
+  "abilities": null,
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Bola Shot",
+   "value": 100.0,
+   "text": "100",
+   "detail": "25 (direct hit) | 75 (over time) | 100 - 60 (explosion, enemy) | 50 - 30 (explosion, self)"
+  },
+  "maxDps": {
+   "value": 154.0,
+   "label": "Revdraw Crossbow",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "genji",
+  "name": "Genji",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Shuriken",
+    "dps": 92.05,
+    "dpsReload": 85.94,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "27 (per shuriken)",
+    "detail": "27 (per shuriken) | 81 (per shot)"
+   },
+   {
+    "label": "Shuriken Alt Fire",
+    "dps": 119.12,
+    "dpsReload": 109.09,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "27 (per shuriken)",
+    "detail": "27 (per shuriken) | 81 (per shot)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Swift Strike (8s cd)",
+    "text": "60",
+    "detail": "60"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Dragonblade",
+   "value": 158.05,
+   "text": "158.05/s",
+   "detail": "158.05 while swinging continuously"
+  },
+  "maxDps": {
+   "value": 119.12,
+   "label": "Shuriken Alt Fire",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "hanzo",
+  "name": "Hanzo",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Storm Bow",
+    "dps": 102.46,
+    "dpsReload": 102.46,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "125 (max charge)",
+    "detail": "125 (max charge) | 25 (min charge)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Storm Arrows (8s cd)",
+    "text": "75",
+    "detail": "75"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Dragonstrike",
+   "value": 400.0,
+   "text": "400/s",
+   "detail": "125 (initial arrow) | 200 per second (outer) | 400 per second (inner)"
+  },
+  "maxDps": {
+   "value": 102.46,
+   "label": "Storm Bow",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "junkrat",
+  "name": "Junkrat",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Frag Launcher",
+    "dps": 180.0,
+    "dpsReload": 124.13,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "45 (direct hit)",
+    "detail": "45 (direct hit) | 80 - 10 (splash, enemy)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Concussion Mine (7s cd)",
+    "text": "120",
+    "detail": "120 - 55"
+   },
+   {
+    "label": "Steel Trap (10s cd)",
+    "text": "100",
+    "detail": "100"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "RIP-Tire",
+   "value": 600.0,
+   "text": "600",
+   "detail": "600 - 60"
+  },
+  "maxDps": {
+   "value": 180.0,
+   "label": "Frag Launcher",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "mccree",
+  "name": "McCree",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Peacekeeper",
+    "dps": 140.0,
+    "dpsReload": 93.33,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "70 - 21",
+    "detail": ""
+   },
+   {
+    "label": "Fan the Hammer",
+    "dps": 416.5,
+    "dpsReload": 135.12,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "50 - 15",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Flashbang (12s cd)",
+    "text": "75",
+    "detail": "75"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Deadeye",
+   "value": 300.0,
+   "text": "300/s",
+   "detail": "150 per second (during warning) | 300 per second (remaining duration)"
+  },
+  "maxDps": {
+   "value": 140.0,
+   "label": "Peacekeeper",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "mei",
+  "name": "Mei",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Endothermic Blaster",
+    "dps": 110.0,
+    "dpsReload": 90.59,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "5.5",
+    "detail": ""
+   },
+   {
+    "label": "Icicle",
+    "dps": 106.25,
+    "dpsReload": 104.85,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "85",
+    "detail": ""
+   }
+  ],
+  "abilities": null,
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Blizzard",
+   "value": 20.0,
+   "text": "20/s",
+   "detail": "20 per second"
+  },
+  "maxDps": {
+   "value": 110.0,
+   "label": "Endothermic Blaster",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "pharah",
+  "name": "Pharah",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Rocket Launcher",
+    "dps": 150.0,
+    "dpsReload": 114.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "40 (direct hit)",
+    "detail": "40 (direct hit) | 80 - 24.6 (splash, enemy) | 20 - 6.15 (splash, self)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Concussive Blast (8s cd)",
+    "text": "30",
+    "detail": "30 (direct hit only)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Barrage",
+   "value": 25.0,
+   "text": "25",
+   "detail": "10 (direct hit) | 25 - 7.5 (splash, enemy) | 12.5 - 3.75 (splash, self)"
+  },
+  "maxDps": {
+   "value": 150.0,
+   "label": "Rocket Launcher",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "reaper",
+  "name": "Reaper",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Hellfire Shotguns",
+    "dps": 230.0,
+    "dpsReload": 153.33,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "5.75 - 1.725 per pellet",
+    "detail": "5.75 - 1.725 per pellet | 115 - 34.5 per shot"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Dire Triggers (6s cd)",
+    "text": "138",
+    "detail": "3.45 - 1.035 (per pellet) | 69 - 20.7 (per blast) | 138 - 41.4 (both blasts)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Death Blossom",
+   "value": 185.0,
+   "text": "185/s",
+   "detail": "185/s per enemy"
+  },
+  "maxDps": {
+   "value": 230.0,
+   "label": "Hellfire Shotguns",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "shion",
+  "name": "Shion",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Kira Pistols",
+    "dps": 140.0,
+    "dpsReload": 105.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "35 - 10.5",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Execution (5s cd)",
+    "text": "140",
+    "detail": "10 - 3 (per shot) | 140 - 42 (total)"
+   },
+   {
+    "label": "Joyride (15s cd)",
+    "text": "130",
+    "detail": "30 (impact while riding) | 130 (ground launch damage) | 30 (air launch impact damage) | 100 (air launch explosion damage)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Satsuriku Spree",
+   "value": 180.0,
+   "text": "180",
+   "detail": "180 - 90"
+  },
+  "maxDps": {
+   "value": 140.0,
+   "label": "Kira Pistols",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "sierra",
+  "name": "Sierra",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Helix Rifle",
+    "dps": 185.13,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "8.5 (per pellet)",
+    "detail": "8.5 (per pellet) | 17 (per volley)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Tracking Shot (10s cd)",
+    "text": "35",
+    "detail": "35"
+   },
+   {
+    "label": "Tremor Charge (7s cd)",
+    "text": "100",
+    "detail": "100 (inner shockwave) | 60 (outer shockwave)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Trailblazer",
+   "value": 180.0,
+   "text": "180",
+   "detail": "180 - 72 (area of effect)"
+  },
+  "maxDps": {
+   "value": 185.13,
+   "label": "Helix Rifle",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "sojourn",
+  "name": "Sojourn",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Railgun",
+    "dps": 144.0,
+    "dpsReload": 100.93,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "9",
+    "detail": ""
+   },
+   {
+    "label": "Charged Shot",
+    "dps": 187.5,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": true,
+    "hit": "120 at full energy, 0.64 s recovery (energy-limited)",
+    "detail": "120 - 60 (max charge) | 21 - 10.5 (min charge)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Disruptor Shot (15s cd)",
+    "text": "315",
+    "detail": "90 per second | 315 total (wiki total)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": null,
+  "maxDps": {
+   "value": 144.0,
+   "label": "Railgun",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "soldier-76",
+  "name": "Soldier: 76",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Heavy Pulse Rifle",
+    "dps": 171.0,
+    "dpsReload": 117.93,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "19 - 5.7",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Helix Rockets (6s cd)",
+    "text": "120",
+    "detail": "40 (direct hit bonus) | 80 - 40 (splash, enemy) | 40 - 20 (splash, self) (wiki total)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": null,
+  "maxDps": {
+   "value": 171.0,
+   "label": "Heavy Pulse Rifle",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "symmetra",
+  "name": "Symmetra",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Photon Projector",
+    "dps": 180.0,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "60/120/180 per second (level 1/2/3)",
+    "detail": ""
+   },
+   {
+    "label": "Photon Projector Alt Fire",
+    "dps": 90.9,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "5 - 100 (direct hit, min - max charge)",
+    "detail": "5 - 100 (direct hit, min - max charge) | 2.5 - 50 (aoe at falloff start, min - max charge) | 2.5 - 12.5 (aoe at max radius, min - max charge)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Sentry Turret (10s cd)",
+    "text": "30/s",
+    "detail": "30 per second"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": null,
+  "maxDps": {
+   "value": 180.0,
+   "label": "Photon Projector",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "torbjorn",
+  "name": "Torbjörn",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Rivet Gun",
+    "dps": 137.2,
+    "dpsReload": 112.66,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "70",
+    "detail": ""
+   },
+   {
+    "label": "Rivet Gun Alt Fire",
+    "dps": 178.57,
+    "dpsReload": 135.54,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "12.5 - 3.75 per pellet",
+    "detail": "12.5 - 3.75 per pellet | 125 - 37.5 per shot"
+   },
+   {
+    "label": "Forge Hammer",
+    "dps": 100.0,
+    "dpsReload": 100.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "70",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Deploy Turret (5s cd)",
+    "text": "12",
+    "detail": "12"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Molten Core",
+   "value": 190.0,
+   "text": "190/s",
+   "detail": "190 per second (pools) +100 (pools, bonus against armor)"
+  },
+  "maxDps": {
+   "value": 178.57,
+   "label": "Rivet Gun Alt Fire",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "tracer",
+  "name": "Tracer",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Pulse Pistols",
+    "dps": 230.0,
+    "dpsReload": 120.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "5.75 - 1.725 (per bullet)",
+    "detail": "5.75 - 1.725 (per bullet) | 11.5 - 3.45 (per shot)"
+   }
+  ],
+  "abilities": null,
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Pulse Bomb",
+   "value": 350.0,
+   "text": "350",
+   "detail": "5 (stick) | 350 - 70 (explosion, enemy) | 175 - 35 (explosion, self)"
+  },
+  "maxDps": {
+   "value": 230.0,
+   "label": "Pulse Pistols",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "vendetta",
+  "name": "Vendetta",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Palatine Fang",
+    "dps": 63.9,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": true,
+    "hit": "45 (swing)",
+    "detail": "45 (swing) | 120 (overhead strike)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Projected Edge",
+    "text": "70",
+    "detail": "70"
+   },
+   {
+    "label": "Whirlwind Dash (10s cd)",
+    "text": "70",
+    "detail": "70 - 35"
+   },
+   {
+    "label": "Soaring Slice (7s cd)",
+    "text": "50",
+    "detail": "50"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Sundering Blade",
+   "value": 400.0,
+   "text": "400",
+   "detail": "100/50 (direct/indirect stage 1) | 200/100 (direct/indirect stage 2) | 400/200 (direct/indirect stage 3)"
+  },
+  "maxDps": {
+   "value": 63.9,
+   "label": "Palatine Fang",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "venture",
+  "name": "Venture",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Smart Excavator",
+    "dps": 125.0,
+    "dpsReload": 95.24,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "35 (direct hit bonus)",
+    "detail": "35 (direct hit bonus) | 40 - 12 (explosion)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Drill Dash (8s cd)",
+    "text": "30",
+    "detail": "30 (first hit) | 60 over 0.4 seconds (subsequent hits) | 5 (during Burrow)"
+   },
+   {
+    "label": "Burrow (8s cd)",
+    "text": "110",
+    "detail": "110 - 75 (max charge) | 55 - 37.5 (min charge)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": {
+   "label": "Tectonic Shock",
+   "value": 130.0,
+   "text": "130",
+   "detail": "130"
+  },
+  "maxDps": {
+   "value": 125.0,
+   "label": "Smart Excavator",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "widowmaker",
+  "name": "Widowmaker",
+  "role": "Damage",
+  "slots": [
+   {
+    "label": "Widow's Kiss",
+    "dps": 140.0,
+    "dpsReload": 98.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "14 - 4.2",
+    "detail": ""
+   },
+   {
+    "label": "Widow's Kiss (ADS)",
+    "dps": 80.0,
+    "dpsReload": 70.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "12 - 6 (at 0% power)",
+    "detail": "12 - 6 (at 0% power) | 120 - 60 (at 100% power)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Venom Mine (15s cd)",
+    "text": "125",
+    "detail": "25 per second | 125 total (wiki total)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": null,
+  "ultimate": null,
+  "maxDps": {
+   "value": 140.0,
+   "label": "Widow's Kiss",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "ana",
+  "name": "Ana",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Biotic Rifle",
+    "dps": 93.75,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "75 over 0.59 seconds",
+    "detail": ""
+   },
+   {
+    "label": "Zoom (ADS)",
+    "dps": 93.75,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "75 over 0.59 seconds",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Sleep Dart (14s cd)",
+    "text": "5",
+    "detail": "5"
+   },
+   {
+    "label": "Biotic Grenade (12s cd)",
+    "text": "60",
+    "detail": "60"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Biotic Rifle",
+     "text": "93.75/s",
+     "detail": "75 over 0.59 seconds",
+     "value": 93.75
+    },
+    {
+     "label": "Biotic Grenade",
+     "text": "90",
+     "detail": "90",
+     "value": null
+    }
+   ],
+   "ultimate": {
+    "label": "Nano Boost",
+    "text": "250",
+    "detail": "250"
+   },
+   "dropped": 0,
+   "max": {
+    "value": 140.62,
+    "label": "Biotic Rifle",
+    "detail": "Biotic Rifle 93.75 x1.5 (Biotic Grenade: allies receive +50% healing) = 140.62/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 93.75,
+   "label": "Zoom (ADS)",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "baptiste",
+  "name": "Baptiste",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Biotic Launcher",
+    "dps": 127.5,
+    "dpsReload": 109.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "25 - 7.2 (per shot)",
+    "detail": "25 - 7.2 (per shot) | 75 - 21.6 (per round)"
+   }
+  ],
+  "abilities": null,
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Biotic Launcher Alt Fire",
+     "text": "66.66-99.99/s",
+     "detail": "30 (direct hit) | 60 (splash, ally)",
+     "value": 99.99
+    },
+    {
+     "label": "Regenerative Burst",
+     "text": "50 (100 low health) + 50 over 4s",
+     "detail": "50 (instant, >50% max HP) | 100 (instant, <50% max HP) | 50 over 4 seconds (HoT)",
+     "value": null
+    }
+   ],
+   "ultimate": null,
+   "dropped": 0,
+   "max": {
+    "value": 99.99,
+    "label": "Biotic Launcher Alt Fire",
+    "detail": "Biotic Launcher Alt Fire 99.99 = 99.99/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 127.5,
+   "label": "Biotic Launcher",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "brigitte",
+  "name": "Brigitte",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Rocket Flail",
+    "dps": 75.0,
+    "dpsReload": 75.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "45",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Shield Bash (5s cd)",
+    "text": "70",
+    "detail": "70"
+   },
+   {
+    "label": "Whip Shot (4s cd)",
+    "text": "70",
+    "detail": "70"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Inspire",
+     "text": "15 + 11.25/s",
+     "detail": "15(instant) | 11.25 per second",
+     "value": 11.25
+    },
+    {
+     "label": "Repair Pack",
+     "text": "25 + 100 over 2s",
+     "detail": "25 (instantly) | 100 over 2 seconds (over time)",
+     "value": null
+    }
+   ],
+   "ultimate": null,
+   "dropped": 0,
+   "max": {
+    "value": 11.25,
+    "label": "Inspire",
+    "detail": "Inspire 11.25 = 11.25/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 75.0,
+   "label": "Rocket Flail",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "doctrine",
+  "name": "Doctrine",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Eternal Scepter",
+    "dps": 84.7,
+    "dpsReload": null,
+    "enhanced": [
+     {
+      "label": "infused",
+      "dps": 123.2
+     }
+    ],
+    "estimated": true,
+    "hit": "55 (80 infused) /hit",
+    "detail": "55 - 17 (base) | 80 - 24 (infused)"
+   }
+  ],
+  "abilities": null,
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Eternal Scepter",
+     "text": "84.7/s (169.4 infused)",
+     "detail": "55 per hit x 1.54/s = 84.7/s | 55 - 17 (base) | 110 - 33 (infused)",
+     "value": 84.7
+    },
+    {
+     "label": "Invigorating Drones",
+     "text": "100",
+     "detail": "100 (over time)",
+     "value": null
+    }
+   ],
+   "ultimate": {
+    "label": "Deliverance",
+    "text": "5 per drone",
+    "detail": "5 (per drone)"
+   },
+   "dropped": 0,
+   "max": {
+    "value": 84.7,
+    "label": "Eternal Scepter",
+    "detail": "Eternal Scepter 84.7 = 84.7/s"
+   }
+  },
+  "ultimate": {
+   "label": "Deliverance",
+   "value": 5.0,
+   "text": "5",
+   "detail": "5 (per drone)"
+  },
+  "maxDps": {
+   "value": 84.7,
+   "label": "Eternal Scepter",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "illari",
+  "name": "Illari",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Solar Rifle",
+    "dps": 77.7,
+    "dpsReload": 68.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "75 - 22.5 (max charge)",
+    "detail": "75 - 22.5 (max charge) | 25 - 7.5 (min charge)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Outburst (8s cd)",
+    "text": "25",
+    "detail": "25"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Solar Rifle Alt Fire",
+     "text": "115/s",
+     "detail": "115 per second",
+     "value": 115.0
+    },
+    {
+     "label": "Healing Pylon",
+     "text": "62.5/s",
+     "detail": "50 per hit x 1.25/s = 62.5/s | 50 over 0.45 seconds (allies) | 25 over 0.45 seconds (self)",
+     "value": 62.5
+    }
+   ],
+   "ultimate": null,
+   "dropped": 0,
+   "max": {
+    "value": 177.5,
+    "label": "Solar Rifle Alt Fire + Healing Pylon",
+    "detail": "Solar Rifle Alt Fire 115 + Healing Pylon 62.5 = 177.5/s"
+   }
+  },
+  "ultimate": {
+   "label": "Captive Sun",
+   "value": 160.0,
+   "text": "160",
+   "detail": "5 (direct hit) | 50 (splash) | 160 - 120 (Sunstruck explosion)"
+  },
+  "maxDps": {
+   "value": 77.7,
+   "label": "Solar Rifle",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "jetpack-cat",
+  "name": "Jetpack Cat",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Biotic Pawjectiles",
+    "dps": 107.52,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "24 (per volley)",
+    "detail": "24 (per volley) | 8 (center pellet) | 4 (per paw pellet)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Purr (12s cd)",
+    "text": "30",
+    "detail": "30"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Biotic Pawjectiles",
+     "text": "107.52/s",
+     "detail": "24 (per volley)",
+     "value": 107.52
+    },
+    {
+     "label": "Lifeline",
+     "text": "25/s",
+     "detail": "25 per second (ally)",
+     "value": 25.0
+    },
+    {
+     "label": "Purr",
+     "text": "30 per pulse",
+     "detail": "30 (per pulse, allies) | 18 (per pulse, self)",
+     "value": null
+    }
+   ],
+   "ultimate": null,
+   "dropped": 0,
+   "max": {
+    "value": 107.52,
+    "label": "Biotic Pawjectiles",
+    "detail": "Biotic Pawjectiles 107.52 = 107.52/s"
+   }
+  },
+  "ultimate": {
+   "label": "Catnapper",
+   "value": 25.0,
+   "text": "25",
+   "detail": "25"
+  },
+  "maxDps": {
+   "value": 107.52,
+   "label": "Biotic Pawjectiles",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "juno",
+  "name": "Juno",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Mediblaster",
+    "dps": 116.28,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "7.5 - 2.25 (per round)",
+    "detail": "7.5 - 2.25 (per round) | 90 - 27 (per burst)"
+   },
+   {
+    "label": "Faster Blaster (perk)",
+    "dps": 165.0,
+    "dpsReload": 165.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "",
+    "detail": "",
+    "perk": true
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Pulsar Torpedoes (10s cd)",
+    "text": "85",
+    "detail": "85"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Mediblaster",
+     "text": "93.02/s",
+     "detail": "6 - 1.8 (per round) | 72 - 21.6 (per burst)",
+     "value": 93.02
+    },
+    {
+     "label": "Pulsar Torpedoes",
+     "text": "85",
+     "detail": "85 (direct) | 50 (over time)",
+     "value": null
+    },
+    {
+     "label": "Faster Blaster (perk)",
+     "text": "132/s",
+     "detail": "{{CalcDPS|d=6|f=22}}",
+     "value": 132.0,
+     "perk": true
+    }
+   ],
+   "ultimate": {
+    "label": "Orbital Ray",
+    "text": "85",
+    "detail": "85 per second"
+   },
+   "dropped": 0,
+   "max": {
+    "value": 93.02,
+    "label": "Mediblaster",
+    "detail": "Mediblaster 93.02 = 93.02/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 116.28,
+   "label": "Mediblaster",
+   "note": "",
+   "withPerk": 165.0
+  },
+  "dropped": 0
+ },
+ {
+  "id": "kiriko",
+  "name": "Kiriko",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Kunai",
+    "dps": 120.0,
+    "dpsReload": 102.27,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "60",
+    "detail": ""
+   }
+  ],
+  "abilities": null,
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Healing Ofuda",
+     "text": "168/s",
+     "detail": "12 (per ofuda) | 120 (per volley)",
+     "value": 168.0
+    },
+    {
+     "label": "Protection Suzu",
+     "text": "80",
+     "detail": "80",
+     "value": null
+    }
+   ],
+   "ultimate": null,
+   "dropped": 0,
+   "max": {
+    "value": 168.0,
+    "label": "Healing Ofuda",
+    "detail": "Healing Ofuda 168 = 168/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 120.0,
+   "label": "Kunai",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "lifeweaver",
+  "name": "Lifeweaver",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Thorn Volley",
+    "dps": 131.87,
+    "dpsReload": 99.17,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "6 (per thorn)",
+    "detail": "6 (per thorn) | 12 (per shot)"
+   }
+  ],
+  "abilities": null,
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Healing Blossom",
+     "text": "60.3/s",
+     "detail": "90 over 0.3 seconds (max charge) | 10 over 0.3 seconds (min charge)",
+     "value": 60.3
+    },
+    {
+     "label": "Rejuvenating Dash",
+     "text": "55",
+     "detail": "55",
+     "value": null
+    },
+    {
+     "label": "Life Grip",
+     "text": "75",
+     "detail": "75 (ally)",
+     "value": null
+    }
+   ],
+   "ultimate": {
+    "label": "Tree of Life",
+    "text": "150",
+    "detail": "150 (instant) | 90 per pulse"
+   },
+   "dropped": 0,
+   "max": {
+    "value": 60.3,
+    "label": "Healing Blossom",
+    "detail": "Healing Blossom 60.3 = 60.3/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 131.87,
+   "label": "Thorn Volley",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "lucio",
+  "name": "Lúcio",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Sonic Amplifier",
+    "dps": 85.56,
+    "dpsReload": 64.78,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "22 (per round)",
+    "detail": "22 (per round) | 88 (per volley)"
+   },
+   {
+    "label": "Accelerando (perk)",
+    "dps": 108.24,
+    "dpsReload": 108.24,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "",
+    "detail": "",
+    "perk": true
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Soundwave (5s cd)",
+    "text": "45",
+    "detail": "45"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Crossfade",
+     "text": "20/s",
+     "detail": "20 per second (allies) | 12 per second (self)",
+     "value": 20.0
+    },
+    {
+     "label": "Amp It Up",
+     "text": "56/s",
+     "detail": "56 per second",
+     "value": 56.0
+    }
+   ],
+   "ultimate": null,
+   "dropped": 0,
+   "max": {
+    "value": 56.0,
+    "label": "Amp It Up",
+    "detail": "Amp It Up 56 = 56/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 85.56,
+   "label": "Sonic Amplifier",
+   "note": "",
+   "withPerk": 108.24
+  },
+  "dropped": 0
+ },
+ {
+  "id": "mercy",
+  "name": "Mercy",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Caduceus Blaster",
+    "dps": 100.0,
+    "dpsReload": 78.12,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "20",
+    "detail": ""
+   }
+  ],
+  "abilities": null,
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Caduceus Staff",
+     "text": "55/s",
+     "detail": "55 per second",
+     "value": 55.0
+    },
+    {
+     "label": "Flash Heal",
+     "text": "60 (120 low health)",
+     "detail": "60 (default) | 120 (low health)",
+     "value": null
+    }
+   ],
+   "ultimate": {
+    "label": "Valkyrie",
+    "text": "65",
+    "detail": "65 per second per target"
+   },
+   "dropped": 0,
+   "max": {
+    "value": 55.0,
+    "label": "Caduceus Staff",
+    "detail": "Caduceus Staff 55 = 55/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 100.0,
+   "label": "Caduceus Blaster",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "mizuki",
+  "name": "Mizuki",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Spirit Glaive",
+    "dps": 85.71,
+    "dpsReload": null,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "30 (base)",
+    "detail": "30 (base) | 30 (total damage over time)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Binding Chain (12s cd)",
+    "text": "50",
+    "detail": "50"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Remedy Aura",
+     "text": "20/s",
+     "detail": "14 - 3.5 per second (self) | 20 - 5 per second (allies)",
+     "value": 20.0
+    },
+    {
+     "label": "Healing Kasa",
+     "text": "90",
+     "detail": "90 (1st bounce) | 70 (2nd bounce) | 50 (3rd bounce) | 30 (self)",
+     "value": null
+    }
+   ],
+   "ultimate": {
+    "label": "Kekkai Sanctuary",
+    "text": "100 + 40/s",
+    "detail": "100 (instant) | 40 per second"
+   },
+   "dropped": 0,
+   "max": {
+    "value": 20.0,
+    "label": "Remedy Aura",
+    "detail": "Remedy Aura 20 = 20/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 85.71,
+   "label": "Spirit Glaive",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "moira",
+  "name": "Moira",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Biotic Grasp Alt Fire",
+    "dps": 65.0,
+    "dpsReload": 65.0,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "65 per second",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Biotic Orb (8s cd)",
+    "text": "60/s",
+    "detail": "60 per second, up to 250"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Biotic Grasp",
+     "text": "80/s",
+     "detail": "80 per second (impact) | 17 per second (over time)",
+     "value": 80.0
+    },
+    {
+     "label": "Biotic Orb",
+     "text": "75/s",
+     "detail": "75 per second, up to 300",
+     "value": 75.0
+    }
+   ],
+   "ultimate": {
+    "label": "Coalescence",
+    "text": "140",
+    "detail": "140 per second (allies) | 55 per second (self)"
+   },
+   "dropped": 0,
+   "max": {
+    "value": 155.0,
+    "label": "Biotic Grasp + Biotic Orb",
+    "detail": "Biotic Grasp 80 + Biotic Orb 75 = 155/s"
+   }
+  },
+  "ultimate": {
+   "label": "Coalescence",
+   "value": 85.0,
+   "text": "85/s",
+   "detail": "85 per second"
+  },
+  "maxDps": {
+   "value": 65.0,
+   "label": "Biotic Grasp Alt Fire",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "sombra",
+  "name": "Sombra",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Machine Pistol",
+    "dps": 130.0,
+    "dpsReload": 92.86,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "6.5 - 1.95",
+    "detail": ""
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Cyberspace (13s cd)",
+    "text": "20 + 25/s",
+    "detail": "20 explosion damage, then 25 per second to enemies in the zone for 3 s; enemies are Weakened (-40% damage and healing dealt) (Blizzard patch notes, Oct 6 / Oct 13 / Nov 2026)"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Hotfix",
+     "text": "65 + 25/s",
+     "value": 25.0,
+     "detail": "65 instant + 25 per second on one ally, until 175 total healing or 10 seconds. 17 m range, 2 charges, 8 s cooldown (Blizzard patch notes, Oct 6 / Oct 13 / Nov 2026)"
+    },
+    {
+     "label": "Cyberspace",
+     "text": "40 + 30/s",
+     "value": 30.0,
+     "detail": "40 instant healing, then 30 per second to allies in a 5 m zone for 3 s. 13 s cooldown (Blizzard patch notes, Oct 6 / Oct 13 / Nov 2026)"
+    }
+   ],
+   "ultimate": null,
+   "dropped": 0,
+   "max": {
+    "value": 55.0,
+    "label": "Hotfix + Cyberspace",
+    "detail": "Hotfix 25 + Cyberspace 30 = 55/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 130.0,
+   "label": "Machine Pistol",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "wuyang",
+  "name": "Wuyang",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Xuanwu Staff",
+    "dps": 90.91,
+    "dpsReload": 74.07,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "10 (direct hit bonus, uncharged)",
+    "detail": "10 (direct hit bonus, uncharged) | 20 (splash, uncharged) | 40 (direct hit bonus, charged) | 60 (splash, charged)"
+   }
+  ],
+  "abilities": [
+   {
+    "label": "Guardian Wave (14s cd)",
+    "text": "80",
+    "detail": "80 - 40"
+   }
+  ],
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Restorative Stream",
+     "text": "20/s (75 manual)",
+     "detail": "20 per second (passive) | 55 per second (bonus manual healing) | 20 passive + 55 manual healing stack to 75 per second (wiki)",
+     "value": 75.0
+    },
+    {
+     "label": "Guardian Wave",
+     "text": "80",
+     "detail": "80",
+     "value": null
+    }
+   ],
+   "ultimate": {
+    "label": "Tidal Blast",
+    "text": "250",
+    "detail": "250"
+   },
+   "dropped": 0,
+   "max": {
+    "value": 112.5,
+    "label": "Restorative Stream",
+    "detail": "Restorative Stream 75 x1.5 (Guardian Wave: allies, and Wuyang, receive +50% healing) = 112.5/s"
+   }
+  },
+  "ultimate": {
+   "label": "Tidal Blast",
+   "value": 100.0,
+   "text": "100",
+   "detail": "100"
+  },
+  "maxDps": {
+   "value": 90.91,
+   "label": "Xuanwu Staff",
+   "note": ""
+  },
+  "dropped": 0
+ },
+ {
+  "id": "zenyatta",
+  "name": "Zenyatta",
+  "role": "Support",
+  "slots": [
+   {
+    "label": "Orb of Destruction",
+    "dps": 125.0,
+    "dpsReload": 108.7,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "50",
+    "detail": ""
+   },
+   {
+    "label": "Orb of Destruction Alt Fire",
+    "dps": 77.64,
+    "dpsReload": 68.18,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "50 per orb",
+    "detail": "50 per orb | 250 per volley"
+   },
+   {
+    "label": "Focused Destruction (perk)",
+    "dps": 119.05,
+    "dpsReload": 119.05,
+    "enhanced": [],
+    "estimated": false,
+    "hit": "",
+    "detail": "",
+    "perk": true
+   }
+  ],
+  "abilities": null,
+  "abilitiesDropped": 0,
+  "heals": {
+   "slots": [
+    {
+     "label": "Orb of Harmony",
+     "text": "35/s",
+     "detail": "35 health per second",
+     "value": 35.0
+    }
+   ],
+   "ultimate": {
+    "label": "Transcendence",
+    "text": "400",
+    "detail": "400 health per second"
+   },
+   "dropped": 0,
+   "max": {
+    "value": 35.0,
+    "label": "Orb of Harmony",
+    "detail": "Orb of Harmony 35 = 35/s"
+   }
+  },
+  "ultimate": null,
+  "maxDps": {
+   "value": 125.0,
+   "label": "Orb of Destruction",
+   "note": ""
+  },
+  "dropped": 0
+ }
+]

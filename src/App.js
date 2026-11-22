@@ -1,6 +1,7 @@
 import './css/App.css';
 import './css/FireEmblem.css';
 import './css/FF13.css';
+import './css/Overwatch.css';
 import React from "react";
 import Navbar from "./components/Navbar";
 import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";

@@ -1,0 +1,234 @@
+.owContainer {
+    width: 100%;
+    min-height: calc(100% - 47px);
+    background: linear-gradient(to right, #060913, #101731, #060913);
+    color: #e8ecf8;
+    display: flex;
+    justify-content: center;
+    padding: 16px 12px 40px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.owPage {
+    width: 100%;
+    max-width: 1400px;
+}
+
+.owTitle {
+    margin: 4px 0 12px;
+    text-align: center;
+}
+
+.owControls {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.owChip {
+    background: rgba(255, 255, 255, 0.08);
+    color: inherit;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+    padding: 5px 14px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.owChip:hover {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.owChipOn {
+    background: #f99e1a;
+    border-color: #f99e1a;
+    color: #111;
+}
+
+.owHint {
+    font-size: 13px;
+    opacity: 0.75;
+    max-width: 760px;
+    margin: 0 auto 14px;
+    text-align: center;
+}
+
+/*
+ * FireEmblem.css styles bare table / tr / td / th elements for the whole app (gold border, grey rows,
+ * 50% width). Everything below is scoped under .owTable so it wins over those rules without editing them.
+ */
+.owCard {
+    background: #1b2547;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 10px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(0, 0, 0, 0.4);
+    /* clip, not hidden: keeps the rounded corners without breaking the sticky header */
+    overflow: clip;
+}
+
+.owTable {
+    width: 100%;
+    border: 0;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: transparent;
+}
+
+.owTable thead {
+    position: static;
+    background: transparent;
+    z-index: auto;
+}
+
+.owTable tr,
+.owTable tr:nth-child(even) {
+    background: transparent;
+}
+
+.owTable th,
+.owTable td,
+.owTable th:first-child,
+.owTable td:first-child {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: inherit;
+}
+
+.owTable thead th,
+.owTable thead th:first-child {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #0c1230;
+    border-bottom: 2px solid #f99e1a;
+}
+
+.owTable thead th:first-child {
+    width: 13%;
+}
+
+.owTable thead button {
+    width: 100%;
+    background: none;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    font-weight: 700;
+    padding: 9px 6px;
+    cursor: pointer;
+}
+
+.owTable thead button:hover,
+.owTable thead .owSorted button {
+    background: rgba(249, 158, 26, 0.25);
+}
+
+.owTable .owHero {
+    background: #1b2547;
+}
+
+/* Each hero is one <tbody> holding both of its rows, so alternating tbody backgrounds stripe the pairs. */
+.owTable .owHero:nth-of-type(even) {
+    background: #26335f;
+}
+
+.owTable .owHero:hover {
+    background: #34457d;
+}
+
+.owTable th.owName {
+    font-size: 16px;
+    text-align: left;
+    padding: 4px 8px;
+    vertical-align: middle;
+    border-left: 4px solid #888;
+}
+
+.owTable .owRoleTank th.owName { border-left-color: #4aa3ff; }
+.owTable .owRoleDamage th.owName { border-left-color: #ff5a5a; }
+.owTable .owRoleSupport th.owName { border-left-color: #5fe08a; }
+
+.owTable .owRoleTag {
+    display: block;
+    font-size: 11px;
+    font-weight: 400;
+    opacity: 0.6;
+}
+
+.owTable td.owLabel {
+    font-size: 11px;
+    line-height: 1.2;
+    opacity: 0.65;
+    text-align: center;
+    vertical-align: bottom;
+    padding: 5px 4px 0;
+    overflow-wrap: anywhere;
+}
+
+.owTable td.owValue {
+    text-align: center;
+    vertical-align: top;
+    padding: 1px 4px 6px;
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+}
+
+.owTable .owEnhanced {
+    color: #f99e1a;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.owTable td.owNoDps {
+    font-size: 14px;
+}
+
+.owTable .owUnit {
+    font-size: 11px;
+    opacity: 0.6;
+    margin-left: 1px;
+}
+
+/* Healing: second pair of rows for supports */
+.owTable tr.owHealRow td.owLabel {
+    border-top: 1px dashed rgba(255, 255, 255, 0.15);
+    padding-top: 6px;
+}
+
+.owTable td.owHealLabel {
+    color: #7be0a0;
+}
+
+.owTable td.owHealValue {
+    color: #5fe08a;
+    font-weight: 600;
+}
+
+.owTable td.owPerk {
+    color: #b9a6ff;
+}
+
+.owTable td.owMax {
+    font-weight: 700;
+    font-size: 17px;
+    color: #ffd27a;
+}
+
+.owTable td.owHealMax {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* Damaging cooldown abilities sit in the same row as the weapons, in orange */
+.owTable td.owAbilLabel {
+    color: #ffb27a;
+}
+
+.owTable td.owAbilValue {
+    color: #ff9a56;
+    font-weight: 600;
+}

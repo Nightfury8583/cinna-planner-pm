@@ -271,3 +271,116 @@
     outline: 2px solid #b9a4ff;
     outline-offset: 2px;
 }
+
+/* Shop reference tables (styled after the Overwatch table) */
+.ffTabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.ffTab {
+    background: rgba(255, 255, 255, 0.08);
+    color: inherit;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+    padding: 5px 14px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.ffTab:hover {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.ffTabActive,
+.ffTabActive:hover {
+    background: #b85c00;
+    border-color: #b85c00;
+    color: #fff;
+}
+
+.ffTableWrap {
+    background: #1b2547;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 10px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(0, 0, 0, 0.4);
+    overflow-x: auto;
+}
+
+/*
+ * FireEmblem.css styles bare table / tr / td / th elements for the whole app (gold border, grey rows,
+ * 50% width). Everything below is scoped under .ffTable so it wins over those rules without editing them.
+ */
+.ffTable {
+    width: 100%;
+    border: 0;
+    border-collapse: collapse;
+    background: transparent;
+}
+
+.ffTable thead {
+    position: static;
+    background: transparent;
+    z-index: auto;
+}
+
+.ffTable tr {
+    background: #1b2547;
+}
+
+.ffTable tbody tr:nth-child(even) {
+    background: #26335f;
+}
+
+.ffTable tbody tr:hover {
+    background: #34457d;
+}
+
+.ffTable th,
+.ffTable td,
+.ffTable th:first-child,
+.ffTable td:first-child {
+    border: 0;
+    padding: 7px 10px;
+    text-align: left;
+    color: inherit;
+}
+
+.ffTable thead th,
+.ffTable thead th:first-child {
+    position: static;
+    padding: 0;
+    background: #0c1230;
+    border-bottom: 2px solid #b85c00;
+}
+
+.ffTable .ffNum,
+.ffTable td.ffNum {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.ffSortButton {
+    width: 100%;
+    padding: 9px 10px;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-weight: 700;
+    text-align: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.ffSortButton:hover,
+.ffTable th[aria-sort="ascending"] .ffSortButton,
+.ffTable th[aria-sort="descending"] .ffSortButton {
+    background: rgba(184, 92, 0, 0.35);
+}
+
+.ffTableWrap + .ffMuted {
+    margin: 10px 0 0;
+}
