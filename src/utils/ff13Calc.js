@@ -238,7 +238,7 @@ export function calculateStage({item, nextItem, startTotalExp, booster, expCompo
 /**
  * Whole plan: every stage from the chosen item to the end of the chosen goal, plus totals.
  *
- * input:  {itemId, goal, level, expInto, boosterId, expId}
+ * input:  {itemId, goal, level, expInto, boosterId, expId, currentGil}
  *         boosterId / expId are optional and are used for every stage.
  * data:   {itemMap, componentMap, constants}
  */
@@ -271,8 +271,9 @@ export function calculatePlan(data, input) {
 
     const gil = stages.reduce((sum, s) => sum + s.gil, 0);
     const unbuyable = [...new Set(stages.flatMap((s) => s.unbuyable))];
-    const credit = componentMap[constants.chips.credit];
     const incentive = componentMap[constants.chips.incentive];
+    const currentGil = Math.max(0, Math.floor(Number(input.currentGil)) || 0);
+    const gilToRaise = Math.max(0, gil - currentGil);
     return {
         item,
         ultimate: itemMap[item.ultimateId],
@@ -281,8 +282,9 @@ export function calculatePlan(data, input) {
         totals: {
             gil,
             unbuyable,
-            creditChip: {component: credit, count: Math.ceil(gil / credit.sellPrice)},
-            incentiveChip: {component: incentive, count: Math.ceil(gil / incentive.sellPrice)},
+            currentGil,
+            gilToRaise,
+            incentiveChip: {component: incentive, count: Math.ceil(gilToRaise / incentive.sellPrice)},
         },
     };
 }

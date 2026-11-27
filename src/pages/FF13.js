@@ -41,13 +41,14 @@ function FF13() {
     const [goal, setGoal] = useState('master')
     const [level, setLevel] = useState(1)
     const [expInto, setExpInto] = useState(0)
-    const [boosterId, setBoosterId] = useState(null)
+    const [currentGil, setCurrentGil] = useState(0)
+    const [boosterId, setBoosterId] = useState('sturdy-bone')
     const [expId, setExpId] = useState(null)
     const [includeDrops, setIncludeDrops] = useState(false) // false = only components you can buy
 
     const plan = useMemo(
-        () => (itemId ? calculatePlan(DATA, {itemId, goal, level, expInto, boosterId, expId}) : null),
-        [itemId, goal, level, expInto, boosterId, expId]
+        () => (itemId ? calculatePlan(DATA, {itemId, goal, level, expInto, boosterId, expId, currentGil}) : null),
+        [itemId, goal, level, expInto, boosterId, expId, currentGil]
     )
 
     const handleItem = (id) => {
@@ -181,6 +182,16 @@ function FF13() {
                                         value={expInto}
                                         disabled={nextLevelCost == null}
                                         onChange={(e) => setExpInto(e.target.value)}
+                                    />
+                                </label>
+                                <label className="ffField ffSmall">
+                                    <span className="ffLabel">Current gil</span>
+                                    <input
+                                        className="ffInput"
+                                        type="number"
+                                        min={0}
+                                        value={currentGil}
+                                        onChange={(e) => setCurrentGil(e.target.value)}
                                     />
                                 </label>
                             </div>
