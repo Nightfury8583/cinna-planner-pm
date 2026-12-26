@@ -7,6 +7,7 @@ import {
     defaultProgress,
     expForNextLevel,
     expOptions,
+    hasUpgradeSource,
     maxStats,
 } from '../utils/ff13Calc'
 import ItemCombobox from '../components/ff13/ItemCombobox'
@@ -41,6 +42,7 @@ function FF13() {
     const [goal, setGoal] = useState('master')
     const [level, setLevel] = useState(1)
     const [expInto, setExpInto] = useState(0)
+    const [acquired, setAcquired] = useState('found') // 'upgraded' or 'found'
     const [currentGil, setCurrentGil] = useState(0)
     const [boosterId, setBoosterId] = useState('sturdy-bone')
     const [expId, setExpId] = useState(null)
@@ -54,10 +56,20 @@ function FF13() {
     const handleItem = (id) => {
         setItemId(id)
         if (id) {
-            const progress = defaultProgress(ItemMap[id], ItemMap)
+            const target = ItemMap[id]
+            const mode = target.buyPrice == null && hasUpgradeSource(target) ? 'upgraded' : 'found'
+            const progress = defaultProgress(target, ItemMap, mode)
+            setAcquired(mode)
             setLevel(progress.level)
             setExpInto(progress.expInto)
         }
+    }
+
+    const handleAcquired = (mode) => {
+        setAcquired(mode)
+        const progress = defaultProgress(ItemMap[itemId], ItemMap, mode)
+        setLevel(progress.level)
+        setExpInto(progress.expInto)
     }
 
     const item = plan ? plan.item : null
@@ -159,13 +171,36 @@ function FF13() {
                                 </div>
                             )}
 
+                            {hasUpgradeSource(item) && (
+                                <div className="ffRadios">
+                                    <label>
+                                        <input
+                                            type="radio"
+                                            name="ffAcquired"
+                                            checked={acquired === 'upgraded'}
+                                            onChange={() => handleAcquired('upgraded')}
+                                        />
+                                        {' '}Upgraded from {ItemMap[item.upgradedFrom[0].item].name} (keeps its EXP)
+                                    </label>
+                                    <label>
+                                        <input
+                                            type="radio"
+                                            name="ffAcquired"
+                                            checked={acquired === 'found'}
+                                            onChange={() => handleAcquired('found')}
+                                        />
+                                        {' '}Bought or found (starts at level 1)
+                                    </label>
+                                </div>
+                            )}
+
                             <div className="ffRow">
                                 <label className="ffField ffSmall">
                                     <span className="ffLabel">Level</span>
                                     <input
                                         className="ffInput"
                                         type="number"
-                                        min={item.startLevel}
+                                        min={1}
                                         max={item.maxLevel}
                                         value={level}
                                         onChange={(e) => setLevel(e.target.value)}

@@ -34,21 +34,28 @@ export function levelFromTotalExp(item, totalExp) {
     return {level, expInto: totalExp - expToReach(item, level)};
 }
 
+/** True if the item can be made by upgrading another item (so it can start with carried-over EXP). */
+export function hasUpgradeSource(item) {
+    return Boolean(item.upgradedFrom && item.upgradedFrom.length > 0);
+}
+
 /**
- * Where a freshly obtained item starts. Upgrade-only items start with the EXP carried over from
- * the item they are upgraded from; everything else starts at level 1 / its start level with 0 EXP.
+ * Where a freshly obtained item starts. `acquired` is "upgraded" (made from the item it upgrades
+ * from, so it keeps that item's EXP) or "found" (bought, dropped or picked up: level 1, 0 EXP).
+ * Without `acquired`, items that cannot be bought are assumed to be upgraded, everything else found.
  */
-export function defaultProgress(item, itemMap) {
-    if (item.buyPrice == null && item.upgradedFrom && item.upgradedFrom.length > 0) {
+export function defaultProgress(item, itemMap, acquired) {
+    const mode = acquired || (item.buyPrice == null && hasUpgradeSource(item) ? 'upgraded' : 'found');
+    if (mode === 'upgraded' && hasUpgradeSource(item)) {
         const source = itemMap[item.upgradedFrom[0].item];
         if (source) return levelFromTotalExp(item, source.masterExp);
     }
-    return {level: item.startLevel, expInto: 0};
+    return {level: 1, expInto: 0};
 }
 
-/** Clamp user input to something the item can really be at. */
+/** Clamp user input to something the item can really be at. Any item can be at level 1. */
 export function normalizeProgress(item, level, expInto) {
-    const lvl = Math.min(item.maxLevel, Math.max(item.startLevel, Math.floor(Number(level)) || item.startLevel));
+    const lvl = Math.min(item.maxLevel, Math.max(1, Math.floor(Number(level)) || 1));
     const cost = expForNextLevel(item, lvl);
     const max = cost == null ? 0 : cost - 1;
     const exp = Math.min(max, Math.max(0, Math.floor(Number(expInto)) || 0));
