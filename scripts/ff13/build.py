@@ -646,6 +646,7 @@ def main():
     chips = {
         "credit": next(c["id"] for c in components.values() if c["name"] == "Credit Chip"),
         "incentive": next(c["id"] for c in components.values() if c["name"] == "Incentive Chip"),
+        "perfume": next(c["id"] for c in components.values() if c["name"] == "Perfume"),
     }
     constants = {
         "ranks": {"min": 1, "max": 11, "note": "Rank 1 earns the most EXP per component, rank 11 the least."},

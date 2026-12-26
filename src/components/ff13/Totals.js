@@ -2,7 +2,7 @@ import React from 'react'
 import {formatGil, formatNumber} from './format'
 
 function Totals({totals}) {
-    const {gil, unbuyable, currentGil, gilToRaise, incentiveChip} = totals
+    const {gil, unbuyable, currentGil, gilToRaise, incentiveChip, perfume} = totals
 
     return (
         <section className="ffCard ffTotals">
@@ -27,9 +27,16 @@ function Totals({totals}) {
                         <span className="ffMuted"> ({formatGil(incentiveChip.component.sellPrice)} each)</span>
                     </dd>
                 </div>
+                <div className="ffLine">
+                    <dt>{perfume.component.name}s</dt>
+                    <dd>
+                        <strong>{formatNumber(perfume.count)}</strong>
+                        <span className="ffMuted"> ({formatGil(perfume.component.sellPrice)} each)</span>
+                    </dd>
+                </div>
             </dl>
             <p className="ffMuted">
-                Incentive chips needed to cover the gil you still need, sold to a shop for gil.
+                Incentive chips or perfumes needed to cover the gil you still need, sold to a shop for gil. Each line is an alternative, not an addition.
             </p>
             {unbuyable.length > 0 && (
                 <p className="ffWarning">

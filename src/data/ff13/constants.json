@@ -33,6 +33,7 @@
   ],
   "chips": {
     "credit": "credit-chip",
-    "incentive": "incentive-chip"
+    "incentive": "incentive-chip",
+    "perfume": "perfume"
   }
 }

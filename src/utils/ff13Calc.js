@@ -272,6 +272,7 @@ export function calculatePlan(data, input) {
     const gil = stages.reduce((sum, s) => sum + s.gil, 0);
     const unbuyable = [...new Set(stages.flatMap((s) => s.unbuyable))];
     const incentive = componentMap[constants.chips.incentive];
+    const perfume = componentMap[constants.chips.perfume];
     const currentGil = Math.max(0, Math.floor(Number(input.currentGil)) || 0);
     const gilToRaise = Math.max(0, gil - currentGil);
     return {
@@ -285,6 +286,7 @@ export function calculatePlan(data, input) {
             currentGil,
             gilToRaise,
             incentiveChip: {component: incentive, count: Math.ceil(gilToRaise / incentive.sellPrice)},
+            perfume: {component: perfume, count: Math.ceil(gilToRaise / perfume.sellPrice)},
         },
     };
 }
